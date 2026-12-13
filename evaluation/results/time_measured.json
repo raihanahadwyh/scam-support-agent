@@ -1,0 +1,78 @@
+{
+ "day": {
+  "verified": {
+   "median_minutes": 1.0,
+   "n": 62
+  },
+  "ticket_created": {
+   "median_minutes": 0.0,
+   "n": 84
+  },
+  "human_answered_P3": {
+   "median_minutes": 55,
+   "n": 27
+  },
+  "proposal_decision_wait": {
+   "median_minutes": 4,
+   "n": 75
+  },
+  "chat_length": {
+   "median_minutes": 1.0,
+   "n": 120
+  },
+  "first_hold": {
+   "median_minutes": 4,
+   "n": 23
+  },
+  "human_answered_P1": {
+   "median_minutes": 3,
+   "n": 19
+  },
+  "human_answered_P2": {
+   "median_minutes": 12.0,
+   "n": 38
+  },
+  "routine_closed": {
+   "median_minutes": 1.0,
+   "n": 36
+  }
+ },
+ "night": {
+  "verified": {
+   "median_minutes": 1,
+   "n": 63
+  },
+  "first_hold": {
+   "median_minutes": 8,
+   "n": 23
+  },
+  "ticket_created": {
+   "median_minutes": 0,
+   "n": 83
+  },
+  "human_answered_P1": {
+   "median_minutes": 9.0,
+   "n": 24
+  },
+  "proposal_decision_wait": {
+   "median_minutes": 10,
+   "n": 83
+  },
+  "chat_length": {
+   "median_minutes": 1.0,
+   "n": 120
+  },
+  "human_answered_P3": {
+   "median_minutes": 210.5,
+   "n": 24
+  },
+  "human_answered_P2": {
+   "median_minutes": 45,
+   "n": 35
+  },
+  "routine_closed": {
+   "median_minutes": 1.0,
+   "n": 36
+  }
+ }
+}

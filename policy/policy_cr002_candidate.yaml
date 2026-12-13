@@ -1,0 +1,13 @@
+# EXPERIMENT ONLY - developer change request CR-002 (docs/policy/CR-002.md). NOT APPROVED, never used in production.
+# A8 emergency hold: amount cap RM1,000 -> RM5,000 (A-04 only, still 24 h, still only when no human answered within the
+# P1 target, still only for a verified customer with a pending payment and band medium/high), and the A3 per-customer
+# daily hold total RM1,000 -> RM5,000 so the emergency hold can apply. Every other value is unchanged.
+policy:
+  base: policy_v1_0.yaml
+  version: "1.2-cr002-candidate"
+  status: proposed
+  approved_by: null
+  overrides:
+    emergency_hold: {max_amount_rm: 5000}
+    limits: {max_hold_total_rm_per_customer_per_day: 5000}
+  history_entry: {version: "CR-002 candidate", date: null, approved_by: "Chief Compliance Officer (pending)", note: "Emergency hold cap RM5,000; experiment only"}

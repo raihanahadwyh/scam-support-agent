@@ -1,0 +1,13 @@
+[project]
+name = "scam-support-agent"
+version = "1.0.0"
+description = "SelamatPay scam and fraud support agent (Capstone 4)"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+markers = ["simulator: needs the running SelamatPay simulator (skipped otherwise)"]
+filterwarnings = ["ignore::DeprecationWarning"]

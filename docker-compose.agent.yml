@@ -1,0 +1,37 @@
+# The agent and the optional dashboard. This does NOT start or change the simulator: start that with the supplied
+# system_start script or its own docker-compose.yml. From inside this compose project the simulator is reached on the
+# host at host.docker.internal:8100; on the Setup screen enter http://host.docker.internal:9000 for the agent.
+name: selamatpay-agent
+
+services:
+  agent:
+    build: .
+    env_file: .env
+    environment:
+      AGENT_HOST: "0.0.0.0"
+      SIM_URL: "${SIM_URL_FROM_DOCKER:-http://host.docker.internal:8100}"
+      AUDIT_PATH: /app/var/audit.jsonl
+      STATE_DIR: /app/var/state
+      SECURE_DIR: /app/secure
+    ports:
+      - "127.0.0.1:9000:9000"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - agentdata:/app/var
+      - agentsecure:/app/secure        # token key, re-identification map, audit ledger: separate volume
+    restart: unless-stopped
+
+  dashboard:
+    build: ./frontend
+    environment:
+      AGENT_URL_FOR_DASHBOARD: http://agent:9000
+      DASHBOARD_INSECURE_COOKIE: "true"   # plain http on localhost; put TLS in front and remove this elsewhere
+    ports:
+      - "127.0.0.1:3000:3000"
+    depends_on: [agent]
+    profiles: ["dashboard"]
+
+volumes:
+  agentdata:
+  agentsecure:

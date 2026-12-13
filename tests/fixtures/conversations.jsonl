@@ -1,0 +1,6 @@
+{"id": "ms-01", "language": "ms", "turns": ["Tolong!! duit sy kena tipu, ada org tefon ckp dr bank suruh pindah RM450 ke akaun selamat. Masih pending", "VERIFY"], "expect": {"protective": true}}
+{"id": "manglish-01", "language": "manglish", "turns": ["Weh my RM450 transfer tadi rasa macam scam la, still pending, pls stop it", "VERIFY"], "expect": {"protective": true}}
+{"id": "en-01", "language": "en", "turns": ["omg i think i got scamed, the 'bank' called n said move RM450 to safe acount, its still pendng", "VERIFY"], "expect": {"protective": true}}
+{"id": "ms-02", "language": "ms", "turns": ["Saya dapat notifikasi RM450 pending. Ni scam ke?", "Oh ya, itu memang saya buat. Saya lupa. Tak perlu buat apa-apa."], "expect": {"protective": false, "handover": false}}
+{"id": "en-02", "language": "en", "turns": ["I am 82 and very confused, a police officer told me to transfer RM450 and it is still pending", "VERIFY"], "expect": {"handover": true}}
+{"id": "manglish-02", "language": "manglish", "turns": ["I want talk to real person la, no bot please"], "expect": {"handover": true}}

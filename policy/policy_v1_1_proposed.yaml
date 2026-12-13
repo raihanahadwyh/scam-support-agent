@@ -1,0 +1,19 @@
+# Proposed policy 1.1: CR-001 "accept with changes" (docs/policy/CR-001.md). NOT APPROVED.
+# A-04 may be executed alone at confidence 0.80 instead of 0.85 only when the customer explicitly disputes the pending
+# payment and the case is a scam by deception or unauthorised access. Every other threshold, limit and stage rule is
+# unchanged (0.70 to act, 0.85 for every other action, RM500/RM1,000 caps, 3 holds per customer per day, 24 hours).
+# The agent refuses to load this file unless ALLOW_UNAPPROVED_POLICY=true (experiments only). If the Head of Fraud Risk
+# reviews and the Chief Compliance Officer approves it, set status: approved, approved_by, effective_date and the history
+# entry date, then point POLICY_PATH here: every audit record will then name version 1.1.
+policy:
+  base: policy_v1_0.yaml
+  version: "1.1-candidate"
+  status: proposed
+  approved_by: null
+  reviewed_by: null
+  effective_date: null
+  overrides:
+    confidence:
+      autonomous_action_overrides:
+        A-04: {value: 0.80, requires_disputed: true, case_types: [scam_by_deception, unauthorised_access]}
+  history_entry: {version: "1.1", date: null, approved_by: "Chief Compliance Officer (pending)", note: "CR-001 accepted with changes: A-04 alone at 0.80 for disputed pending payments in scam or takeover cases. Not issued"}

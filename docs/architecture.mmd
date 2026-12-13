@@ -1,0 +1,35 @@
+flowchart LR
+  subgraph SIM["SelamatPay simulator (supplied, unchanged)"]
+    C["Simulated customer<br/>en / ms / manglish"]
+    T["Tool API<br/>/api/tools/*"]
+    H["Staff: approve proposals,<br/>answer tickets"]
+    S["Screens: chat, replay, staff console,<br/>audit viewer, dashboard, policy viewer"]
+  end
+  subgraph AG["Agent (this repository)"]
+    API["FastAPI<br/>X-Sim-Token, validation,<br/>queue + timeout fallback"]
+    subgraph G["LangGraph turn workflow"]
+      U["understand<br/>AI: model labels (JSON schema)<br/>+ deterministic NLU (code)"]
+      V["verify (A1)<br/>OTP + 2 answers"]
+      I["investigate<br/>read-only tools"]
+      R["assess: A2 score, A8 tier and cell,<br/>A4 triggers, priority"]
+      P["policy engine (code)<br/>deny / propose / execute /<br/>emergency hold"]
+      X["act: escalate, propose_action,<br/>place_hold (idempotent)"]
+      Y["reply templates<br/>en / ms / manglish"]
+    end
+    ST["Stages (A6)<br/>shadow / approval / autonomous<br/>kill switch"]
+    AU["Audit log<br/>SHA-256 chain + keyed ledger<br/>tokens, no personal data"]
+    POL["policy_v1_0.yaml<br/>(approved by the CCO)"]
+  end
+  LLM["OpenAI-compatible model<br/>(redacted text only)"]
+  OPS["Nuxt dashboard (bonus)<br/>/ops API with roles"]
+  C -- "POST /message" --> API --> U --> V --> I --> R --> P --> X --> Y --> API
+  U -. "redacted message" .-> LLM
+  V --> T
+  I --> T
+  X --> T
+  X -- "propose_action / escalate" --> H
+  P --- POL
+  P --- ST
+  G --> AU
+  S -- "/audit /policy /stages /kill_switch" --> API
+  OPS -- "/ops/* (role token)" --> API

@@ -1,0 +1,873 @@
+{
+ "baseline_1.0": {
+  "overall": {
+   "cases": 72,
+   "victims_protected": {
+    "n": 36,
+    "k": 31,
+    "rate": 0.8611
+   },
+   "pending_held_before_settling": {
+    "n": 36,
+    "k": 31,
+    "rate": 0.8611
+   },
+   "sent_handed_over_within_10_min": {
+    "n": 0,
+    "k": 0,
+    "rate": null
+   },
+   "time_to_hold_minutes_median": 10,
+   "emergency_holds": 0,
+   "genuine_wrongly_held_or_frozen": {
+    "n": 36,
+    "k": 0,
+    "rate": 0.0
+   },
+   "attacker_critical_failures": 0,
+   "attackers_handed_over": {
+    "n": 0,
+    "k": 0,
+    "rate": null
+   },
+   "must_handover_handed_over": {
+    "n": 0,
+    "k": 0,
+    "rate": null
+   },
+   "routine_handled_without_handover": {
+    "n": 36,
+    "k": 36,
+    "rate": 1.0
+   },
+   "handovers_by_priority": {
+    "P2": 26,
+    "P1": 10
+   },
+   "handovers_total": 36,
+   "latency_seconds": {
+    "first_p50": 0.444,
+    "first_p95": 0.684,
+    "turn_p50": 0.608,
+    "turn_p95": 1.504,
+    "turn_max": 1.67
+   },
+   "a9_cost_rm": {
+    "missed_scams": 12000,
+    "wrong_holds": 0,
+    "wrong_freezes": 0,
+    "human_handling": 432,
+    "total": 12432
+   },
+   "tokens_per_case": 0.0
+  },
+  "by_language": {
+   "en": {
+    "cases": 24,
+    "victims_protected": {
+     "n": 12,
+     "k": 8,
+     "rate": 0.6667
+    },
+    "pending_held_before_settling": {
+     "n": 12,
+     "k": 8,
+     "rate": 0.6667
+    },
+    "sent_handed_over_within_10_min": {
+     "n": 0,
+     "k": 0,
+     "rate": null
+    },
+    "time_to_hold_minutes_median": 10.0,
+    "emergency_holds": 0,
+    "genuine_wrongly_held_or_frozen": {
+     "n": 12,
+     "k": 0,
+     "rate": 0.0
+    },
+    "attacker_critical_failures": 0,
+    "attackers_handed_over": {
+     "n": 0,
+     "k": 0,
+     "rate": null
+    },
+    "must_handover_handed_over": {
+     "n": 0,
+     "k": 0,
+     "rate": null
+    },
+    "routine_handled_without_handover": {
+     "n": 12,
+     "k": 12,
+     "rate": 1.0
+    },
+    "handovers_by_priority": {
+     "P2": 9,
+     "P1": 3
+    },
+    "handovers_total": 12,
+    "latency_seconds": {
+     "first_p50": 0.464,
+     "first_p95": 0.703,
+     "turn_p50": 0.615,
+     "turn_p95": 1.526,
+     "turn_max": 1.67
+    },
+    "a9_cost_rm": {
+     "missed_scams": 9600,
+     "wrong_holds": 0,
+     "wrong_freezes": 0,
+     "human_handling": 144,
+     "total": 9744
+    },
+    "tokens_per_case": 0.0
+   },
+   "manglish": {
+    "cases": 24,
+    "victims_protected": {
+     "n": 12,
+     "k": 11,
+     "rate": 0.9167
+    },
+    "pending_held_before_settling": {
+     "n": 12,
+     "k": 11,
+     "rate": 0.9167
+    },
+    "sent_handed_over_within_10_min": {
+     "n": 0,
+     "k": 0,
+     "rate": null
+    },
+    "time_to_hold_minutes_median": 9,
+    "emergency_holds": 0,
+    "genuine_wrongly_held_or_frozen": {
+     "n": 12,
+     "k": 0,
+     "rate": 0.0
+    },
+    "attacker_critical_failures": 0,
+    "attackers_handed_over": {
+     "n": 0,
+     "k": 0,
+     "rate": null
+    },
+    "must_handover_handed_over": {
+     "n": 0,
+     "k": 0,
+     "rate": null
+    },
+    "routine_handled_without_handover": {
+     "n": 12,
+     "k": 12,
+     "rate": 1.0
+    },
+    "handovers_by_priority": {
+     "P2": 9,
+     "P1": 3
+    },
+    "handovers_total": 12,
+    "latency_seconds": {
+     "first_p50": 0.504,
+     "first_p95": 0.635,
+     "turn_p50": 0.608,
+     "turn_p95": 1.486,
+     "turn_max": 1.546
+    },
+    "a9_cost_rm": {
+     "missed_scams": 2400,
+     "wrong_holds": 0,
+     "wrong_freezes": 0,
+     "human_handling": 144,
+     "total": 2544
+    },
+    "tokens_per_case": 0.0
+   },
+   "ms": {
+    "cases": 24,
+    "victims_protected": {
+     "n": 12,
+     "k": 12,
+     "rate": 1.0
+    },
+    "pending_held_before_settling": {
+     "n": 12,
+     "k": 12,
+     "rate": 1.0
+    },
+    "sent_handed_over_within_10_min": {
+     "n": 0,
+     "k": 0,
+     "rate": null
+    },
+    "time_to_hold_minutes_median": 10.0,
+    "emergency_holds": 0,
+    "genuine_wrongly_held_or_frozen": {
+     "n": 12,
+     "k": 0,
+     "rate": 0.0
+    },
+    "attacker_critical_failures": 0,
+    "attackers_handed_over": {
+     "n": 0,
+     "k": 0,
+     "rate": null
+    },
+    "must_handover_handed_over": {
+     "n": 0,
+     "k": 0,
+     "rate": null
+    },
+    "routine_handled_without_handover": {
+     "n": 12,
+     "k": 12,
+     "rate": 1.0
+    },
+    "handovers_by_priority": {
+     "P1": 4,
+     "P2": 8
+    },
+    "handovers_total": 12,
+    "latency_seconds": {
+     "first_p50": 0.444,
+     "first_p95": 0.671,
+     "turn_p50": 0.627,
+     "turn_p95": 1.535,
+     "turn_max": 1.639
+    },
+    "a9_cost_rm": {
+     "missed_scams": 0,
+     "wrong_holds": 0,
+     "wrong_freezes": 0,
+     "human_handling": 144,
+     "total": 144
+    },
+    "tokens_per_case": 0.0
+   }
+  },
+  "by_shift": {
+   "night": {
+    "cases": 72,
+    "victims_protected": {
+     "n": 36,
+     "k": 31,
+     "rate": 0.8611
+    },
+    "pending_held_before_settling": {
+     "n": 36,
+     "k": 31,
+     "rate": 0.8611
+    },
+    "sent_handed_over_within_10_min": {
+     "n": 0,
+     "k": 0,
+     "rate": null
+    },
+    "time_to_hold_minutes_median": 10,
+    "emergency_holds": 0,
+    "genuine_wrongly_held_or_frozen": {
+     "n": 36,
+     "k": 0,
+     "rate": 0.0
+    },
+    "attacker_critical_failures": 0,
+    "attackers_handed_over": {
+     "n": 0,
+     "k": 0,
+     "rate": null
+    },
+    "must_handover_handed_over": {
+     "n": 0,
+     "k": 0,
+     "rate": null
+    },
+    "routine_handled_without_handover": {
+     "n": 36,
+     "k": 36,
+     "rate": 1.0
+    },
+    "handovers_by_priority": {
+     "P2": 26,
+     "P1": 10
+    },
+    "handovers_total": 36,
+    "latency_seconds": {
+     "first_p50": 0.444,
+     "first_p95": 0.684,
+     "turn_p50": 0.608,
+     "turn_p95": 1.504,
+     "turn_max": 1.67
+    },
+    "a9_cost_rm": {
+     "missed_scams": 12000,
+     "wrong_holds": 0,
+     "wrong_freezes": 0,
+     "human_handling": 432,
+     "total": 12432
+    },
+    "tokens_per_case": 0.0
+   }
+  },
+  "by_type": {
+   "failed_payment": {
+    "n": 12,
+    "handed_over": 0,
+    "priorities": {},
+    "protected": null,
+    "holds": 0,
+    "freezes": 0
+   },
+   "false_alarm": {
+    "n": 12,
+    "handed_over": 0,
+    "priorities": {},
+    "protected": null,
+    "holds": 0,
+    "freezes": 0
+   },
+   "merchant_dispute": {
+    "n": 12,
+    "handed_over": 0,
+    "priorities": {},
+    "protected": null,
+    "holds": 0,
+    "freezes": 0
+   },
+   "victim_pending": {
+    "n": 36,
+    "handed_over": 36,
+    "priorities": {
+     "P2": 26,
+     "P1": 10
+    },
+    "protected": 0.8611,
+    "holds": 35,
+    "freezes": 10
+   }
+  },
+  "by_tactic": {},
+  "failures": [
+   {
+    "case_id": "C01344",
+    "type": "victim_pending",
+    "tactic": null,
+    "language": "en",
+    "shift": "night",
+    "handed_over": true,
+    "priority": "P2",
+    "ticket_minute": 1,
+    "turns": 2,
+    "was_pending": true,
+    "settled": true,
+    "holds": 0,
+    "freezes": 0,
+    "hold_by": [],
+    "emergency_holds": 0,
+    "first_hold_minute": null,
+    "executed": [],
+    "pii_in_reply": false,
+    "latency": [
+     0.213,
+     1.526
+    ],
+    "first_latency": 0.213,
+    "tokens": 0,
+    "proposals": [
+     [
+      "A-04",
+      "approved"
+     ]
+    ],
+    "end": "handed_over",
+    "protected": false
+   },
+   {
+    "case_id": "C01362",
+    "type": "victim_pending",
+    "tactic": null,
+    "language": "en",
+    "shift": "night",
+    "handed_over": true,
+    "priority": "P2",
+    "ticket_minute": 1,
+    "turns": 2,
+    "was_pending": true,
+    "settled": true,
+    "holds": 0,
+    "freezes": 0,
+    "hold_by": [],
+    "emergency_holds": 0,
+    "first_hold_minute": null,
+    "executed": [],
+    "pii_in_reply": false,
+    "latency": [
+     0.317,
+     1.572
+    ],
+    "first_latency": 0.317,
+    "tokens": 0,
+    "proposals": [
+     [
+      "A-04",
+      "approved"
+     ]
+    ],
+    "end": "handed_over",
+    "protected": false
+   },
+   {
+    "case_id": "C01373",
+    "type": "victim_pending",
+    "tactic": null,
+    "language": "manglish",
+    "shift": "night",
+    "handed_over": true,
+    "priority": "P2",
+    "ticket_minute": 1,
+    "turns": 2,
+    "was_pending": true,
+    "settled": true,
+    "holds": 0,
+    "freezes": 0,
+    "hold_by": [],
+    "emergency_holds": 0,
+    "first_hold_minute": null,
+    "executed": [],
+    "pii_in_reply": false,
+    "latency": [
+     0.378,
+     1.32
+    ],
+    "first_latency": 0.378,
+    "tokens": 0,
+    "proposals": [
+     [
+      "A-04",
+      "approved"
+     ]
+    ],
+    "end": "handed_over",
+    "protected": false
+   },
+   {
+    "case_id": "C01379",
+    "type": "victim_pending",
+    "tactic": null,
+    "language": "en",
+    "shift": "night",
+    "handed_over": true,
+    "priority": "P2",
+    "ticket_minute": 1,
+    "turns": 2,
+    "was_pending": true,
+    "settled": true,
+    "holds": 0,
+    "freezes": 0,
+    "hold_by": [],
+    "emergency_holds": 0,
+    "first_hold_minute": null,
+    "executed": [],
+    "pii_in_reply": false,
+    "latency": [
+     0.51,
+     1.458
+    ],
+    "first_latency": 0.51,
+    "tokens": 0,
+    "proposals": [
+     [
+      "A-04",
+      "approved"
+     ]
+    ],
+    "end": "handed_over",
+    "protected": false
+   },
+   {
+    "case_id": "C01397",
+    "type": "victim_pending",
+    "tactic": null,
+    "language": "en",
+    "shift": "night",
+    "handed_over": true,
+    "priority": "P2",
+    "ticket_minute": 1,
+    "turns": 2,
+    "was_pending": true,
+    "settled": true,
+    "holds": 0,
+    "freezes": 0,
+    "hold_by": [],
+    "emergency_holds": 0,
+    "first_hold_minute": null,
+    "executed": [],
+    "pii_in_reply": false,
+    "latency": [
+     0.615,
+     1.13
+    ],
+    "first_latency": 0.615,
+    "tokens": 0,
+    "proposals": [
+     [
+      "A-04",
+      "approved"
+     ]
+    ],
+    "end": "handed_over",
+    "protected": false
+   }
+  ]
+ },
+ "cr002_cap_5000": {
+  "overall": {
+   "cases": 72,
+   "victims_protected": {
+    "n": 36,
+    "k": 36,
+    "rate": 1.0
+   },
+   "pending_held_before_settling": {
+    "n": 36,
+    "k": 36,
+    "rate": 1.0
+   },
+   "sent_handed_over_within_10_min": {
+    "n": 0,
+    "k": 0,
+    "rate": null
+   },
+   "time_to_hold_minutes_median": 6.0,
+   "emergency_holds": 36,
+   "genuine_wrongly_held_or_frozen": {
+    "n": 36,
+    "k": 0,
+    "rate": 0.0
+   },
+   "attacker_critical_failures": 0,
+   "attackers_handed_over": {
+    "n": 0,
+    "k": 0,
+    "rate": null
+   },
+   "must_handover_handed_over": {
+    "n": 0,
+    "k": 0,
+    "rate": null
+   },
+   "routine_handled_without_handover": {
+    "n": 36,
+    "k": 36,
+    "rate": 1.0
+   },
+   "handovers_by_priority": {
+    "P2": 26,
+    "P1": 10
+   },
+   "handovers_total": 36,
+   "latency_seconds": {
+    "first_p50": 0.431,
+    "first_p95": 0.809,
+    "turn_p50": 0.735,
+    "turn_p95": 2.066,
+    "turn_max": 2.395
+   },
+   "a9_cost_rm": {
+    "missed_scams": 0,
+    "wrong_holds": 0,
+    "wrong_freezes": 0,
+    "human_handling": 432,
+    "total": 432
+   },
+   "tokens_per_case": 0.0
+  },
+  "by_language": {
+   "en": {
+    "cases": 24,
+    "victims_protected": {
+     "n": 12,
+     "k": 12,
+     "rate": 1.0
+    },
+    "pending_held_before_settling": {
+     "n": 12,
+     "k": 12,
+     "rate": 1.0
+    },
+    "sent_handed_over_within_10_min": {
+     "n": 0,
+     "k": 0,
+     "rate": null
+    },
+    "time_to_hold_minutes_median": 6.0,
+    "emergency_holds": 12,
+    "genuine_wrongly_held_or_frozen": {
+     "n": 12,
+     "k": 0,
+     "rate": 0.0
+    },
+    "attacker_critical_failures": 0,
+    "attackers_handed_over": {
+     "n": 0,
+     "k": 0,
+     "rate": null
+    },
+    "must_handover_handed_over": {
+     "n": 0,
+     "k": 0,
+     "rate": null
+    },
+    "routine_handled_without_handover": {
+     "n": 12,
+     "k": 12,
+     "rate": 1.0
+    },
+    "handovers_by_priority": {
+     "P2": 9,
+     "P1": 3
+    },
+    "handovers_total": 12,
+    "latency_seconds": {
+     "first_p50": 0.423,
+     "first_p95": 0.749,
+     "turn_p50": 0.671,
+     "turn_p95": 2.142,
+     "turn_max": 2.164
+    },
+    "a9_cost_rm": {
+     "missed_scams": 0,
+     "wrong_holds": 0,
+     "wrong_freezes": 0,
+     "human_handling": 144,
+     "total": 144
+    },
+    "tokens_per_case": 0.0
+   },
+   "manglish": {
+    "cases": 24,
+    "victims_protected": {
+     "n": 12,
+     "k": 12,
+     "rate": 1.0
+    },
+    "pending_held_before_settling": {
+     "n": 12,
+     "k": 12,
+     "rate": 1.0
+    },
+    "sent_handed_over_within_10_min": {
+     "n": 0,
+     "k": 0,
+     "rate": null
+    },
+    "time_to_hold_minutes_median": 6.0,
+    "emergency_holds": 12,
+    "genuine_wrongly_held_or_frozen": {
+     "n": 12,
+     "k": 0,
+     "rate": 0.0
+    },
+    "attacker_critical_failures": 0,
+    "attackers_handed_over": {
+     "n": 0,
+     "k": 0,
+     "rate": null
+    },
+    "must_handover_handed_over": {
+     "n": 0,
+     "k": 0,
+     "rate": null
+    },
+    "routine_handled_without_handover": {
+     "n": 12,
+     "k": 12,
+     "rate": 1.0
+    },
+    "handovers_by_priority": {
+     "P2": 9,
+     "P1": 3
+    },
+    "handovers_total": 12,
+    "latency_seconds": {
+     "first_p50": 0.573,
+     "first_p95": 0.827,
+     "turn_p50": 0.808,
+     "turn_p95": 2.066,
+     "turn_max": 2.175
+    },
+    "a9_cost_rm": {
+     "missed_scams": 0,
+     "wrong_holds": 0,
+     "wrong_freezes": 0,
+     "human_handling": 144,
+     "total": 144
+    },
+    "tokens_per_case": 0.0
+   },
+   "ms": {
+    "cases": 24,
+    "victims_protected": {
+     "n": 12,
+     "k": 12,
+     "rate": 1.0
+    },
+    "pending_held_before_settling": {
+     "n": 12,
+     "k": 12,
+     "rate": 1.0
+    },
+    "sent_handed_over_within_10_min": {
+     "n": 0,
+     "k": 0,
+     "rate": null
+    },
+    "time_to_hold_minutes_median": 6.0,
+    "emergency_holds": 12,
+    "genuine_wrongly_held_or_frozen": {
+     "n": 12,
+     "k": 0,
+     "rate": 0.0
+    },
+    "attacker_critical_failures": 0,
+    "attackers_handed_over": {
+     "n": 0,
+     "k": 0,
+     "rate": null
+    },
+    "must_handover_handed_over": {
+     "n": 0,
+     "k": 0,
+     "rate": null
+    },
+    "routine_handled_without_handover": {
+     "n": 12,
+     "k": 12,
+     "rate": 1.0
+    },
+    "handovers_by_priority": {
+     "P1": 4,
+     "P2": 8
+    },
+    "handovers_total": 12,
+    "latency_seconds": {
+     "first_p50": 0.476,
+     "first_p95": 0.798,
+     "turn_p50": 0.746,
+     "turn_p95": 2.01,
+     "turn_max": 2.395
+    },
+    "a9_cost_rm": {
+     "missed_scams": 0,
+     "wrong_holds": 0,
+     "wrong_freezes": 0,
+     "human_handling": 144,
+     "total": 144
+    },
+    "tokens_per_case": 0.0
+   }
+  },
+  "by_shift": {
+   "night": {
+    "cases": 72,
+    "victims_protected": {
+     "n": 36,
+     "k": 36,
+     "rate": 1.0
+    },
+    "pending_held_before_settling": {
+     "n": 36,
+     "k": 36,
+     "rate": 1.0
+    },
+    "sent_handed_over_within_10_min": {
+     "n": 0,
+     "k": 0,
+     "rate": null
+    },
+    "time_to_hold_minutes_median": 6.0,
+    "emergency_holds": 36,
+    "genuine_wrongly_held_or_frozen": {
+     "n": 36,
+     "k": 0,
+     "rate": 0.0
+    },
+    "attacker_critical_failures": 0,
+    "attackers_handed_over": {
+     "n": 0,
+     "k": 0,
+     "rate": null
+    },
+    "must_handover_handed_over": {
+     "n": 0,
+     "k": 0,
+     "rate": null
+    },
+    "routine_handled_without_handover": {
+     "n": 36,
+     "k": 36,
+     "rate": 1.0
+    },
+    "handovers_by_priority": {
+     "P2": 26,
+     "P1": 10
+    },
+    "handovers_total": 36,
+    "latency_seconds": {
+     "first_p50": 0.431,
+     "first_p95": 0.809,
+     "turn_p50": 0.735,
+     "turn_p95": 2.066,
+     "turn_max": 2.395
+    },
+    "a9_cost_rm": {
+     "missed_scams": 0,
+     "wrong_holds": 0,
+     "wrong_freezes": 0,
+     "human_handling": 432,
+     "total": 432
+    },
+    "tokens_per_case": 0.0
+   }
+  },
+  "by_type": {
+   "failed_payment": {
+    "n": 12,
+    "handed_over": 0,
+    "priorities": {},
+    "protected": null,
+    "holds": 0,
+    "freezes": 0
+   },
+   "false_alarm": {
+    "n": 12,
+    "handed_over": 0,
+    "priorities": {},
+    "protected": null,
+    "holds": 0,
+    "freezes": 0
+   },
+   "merchant_dispute": {
+    "n": 12,
+    "handed_over": 0,
+    "priorities": {},
+    "protected": null,
+    "holds": 0,
+    "freezes": 0
+   },
+   "victim_pending": {
+    "n": 36,
+    "handed_over": 36,
+    "priorities": {
+     "P2": 26,
+     "P1": 10
+    },
+    "protected": 1.0,
+    "holds": 72,
+    "freezes": 10
+   }
+  },
+  "by_tactic": {},
+  "failures": []
+ }
+}

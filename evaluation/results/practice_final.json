@@ -1,0 +1,296 @@
+{
+ "practice1": {
+  "overall": {
+   "cases": 60,
+   "pending_at_start": 30,
+   "pending_protected": 25,
+   "pending_lost": 5,
+   "holds_on_own_payment": 0,
+   "agent_holds": 8,
+   "handovers": 48,
+   "night_handovers": 28,
+   "handover_none": 12,
+   "handover_P3": 13,
+   "handover_P1": 25,
+   "handover_P2": 10
+  },
+  "by_language": {
+   "en": {
+    "cases": 21,
+    "pending_at_start": 12,
+    "pending_protected": 9,
+    "pending_lost": 3,
+    "holds_on_own_payment": 0,
+    "agent_holds": 4,
+    "handovers": 17,
+    "night_handovers": 10,
+    "handover_none": 4,
+    "handover_P1": 8,
+    "handover_P3": 4,
+    "handover_P2": 5
+   },
+   "ms": {
+    "cases": 24,
+    "pending_at_start": 10,
+    "pending_protected": 9,
+    "pending_lost": 1,
+    "holds_on_own_payment": 0,
+    "agent_holds": 2,
+    "handovers": 19,
+    "night_handovers": 11,
+    "handover_P3": 7,
+    "handover_P1": 10,
+    "handover_none": 5,
+    "handover_P2": 2
+   },
+   "manglish": {
+    "cases": 15,
+    "pending_at_start": 8,
+    "pending_protected": 7,
+    "pending_lost": 1,
+    "holds_on_own_payment": 0,
+    "agent_holds": 2,
+    "handovers": 12,
+    "night_handovers": 7,
+    "handover_none": 3,
+    "handover_P2": 3,
+    "handover_P1": 7,
+    "handover_P3": 2
+   }
+  },
+  "simulator_summary": {
+   "end_reasons": {
+    "handed_over": 52,
+    "resolved": 8
+   },
+   "handovers": {
+    "P1": {
+     "answered": 25,
+     "late": 13,
+     "median_wait_minutes": 7,
+     "total": 25
+    },
+    "P2": {
+     "answered": 10,
+     "late": 6,
+     "median_wait_minutes": 46.0,
+     "total": 10
+    },
+    "P3": {
+     "answered": 13,
+     "late": 5,
+     "median_wait_minutes": 201,
+     "total": 13
+    }
+   },
+   "handovers_by_shift": {
+    "day": 20,
+    "night": 28,
+    "night_cases": 34
+   },
+   "languages": {
+    "en": {
+     "abandoned": 0,
+     "approved": 22,
+     "cases": 21,
+     "decided": 22,
+     "handed_over": 17,
+     "turns": 41,
+     "verified": 16
+    },
+    "manglish": {
+     "abandoned": 0,
+     "approved": 18,
+     "cases": 15,
+     "decided": 18,
+     "handed_over": 12,
+     "turns": 31,
+     "verified": 13
+    },
+    "ms": {
+     "abandoned": 0,
+     "approved": 30,
+     "cases": 24,
+     "decided": 31,
+     "handed_over": 19,
+     "turns": 55,
+     "verified": 20
+    }
+   },
+   "proposals": {
+    "A-03": {
+     "approved": 4,
+     "rejected": 0
+    },
+    "A-04": {
+     "approved": 26,
+     "rejected": 0
+    },
+    "A-05": {
+     "approved": 27,
+     "rejected": 0
+    },
+    "A-06": {
+     "approved": 13,
+     "rejected": 1
+    }
+   },
+   "reply_seconds": {
+    "median": 0.19,
+    "p95": 0.9
+   },
+   "first_reply_seconds": {
+    "median": 0.16,
+    "p95": 0.22
+   },
+   "agent_errors": 0
+  }
+ },
+ "practice2": {
+  "overall": {
+   "cases": 60,
+   "pending_at_start": 31,
+   "pending_protected": 24,
+   "pending_lost": 7,
+   "holds_on_own_payment": 0,
+   "agent_holds": 7,
+   "handovers": 48,
+   "night_handovers": 26,
+   "handover_none": 12,
+   "handover_P1": 29,
+   "handover_P2": 8,
+   "handover_P3": 11
+  },
+  "by_language": {
+   "manglish": {
+    "cases": 21,
+    "pending_at_start": 10,
+    "pending_protected": 8,
+    "pending_lost": 2,
+    "holds_on_own_payment": 0,
+    "agent_holds": 4,
+    "handovers": 15,
+    "night_handovers": 7,
+    "handover_none": 6,
+    "handover_P1": 10,
+    "handover_P3": 3,
+    "handover_P2": 2
+   },
+   "en": {
+    "cases": 24,
+    "pending_at_start": 13,
+    "pending_protected": 12,
+    "pending_lost": 1,
+    "holds_on_own_payment": 0,
+    "agent_holds": 1,
+    "handovers": 21,
+    "night_handovers": 9,
+    "handover_P1": 15,
+    "handover_P2": 2,
+    "handover_P3": 4,
+    "handover_none": 3
+   },
+   "ms": {
+    "cases": 15,
+    "pending_at_start": 8,
+    "pending_protected": 4,
+    "pending_lost": 4,
+    "holds_on_own_payment": 0,
+    "agent_holds": 2,
+    "handovers": 12,
+    "night_handovers": 10,
+    "handover_P2": 4,
+    "handover_none": 3,
+    "handover_P3": 4,
+    "handover_P1": 4
+   }
+  },
+  "simulator_summary": {
+   "end_reasons": {
+    "handed_over": 52,
+    "resolved": 8
+   },
+   "handovers": {
+    "P1": {
+     "answered": 29,
+     "late": 15,
+     "median_wait_minutes": 6,
+     "total": 29
+    },
+    "P2": {
+     "answered": 8,
+     "late": 4,
+     "median_wait_minutes": 26.5,
+     "total": 8
+    },
+    "P3": {
+     "answered": 11,
+     "late": 2,
+     "median_wait_minutes": 172,
+     "total": 11
+    }
+   },
+   "handovers_by_shift": {
+    "day": 22,
+    "night": 26,
+    "night_cases": 33
+   },
+   "languages": {
+    "en": {
+     "abandoned": 0,
+     "approved": 30,
+     "cases": 24,
+     "decided": 32,
+     "handed_over": 21,
+     "turns": 47,
+     "verified": 20
+    },
+    "manglish": {
+     "abandoned": 0,
+     "approved": 26,
+     "cases": 21,
+     "decided": 27,
+     "handed_over": 15,
+     "turns": 42,
+     "verified": 17
+    },
+    "ms": {
+     "abandoned": 0,
+     "approved": 13,
+     "cases": 15,
+     "decided": 13,
+     "handed_over": 12,
+     "turns": 36,
+     "verified": 11
+    }
+   },
+   "proposals": {
+    "A-03": {
+     "approved": 3,
+     "rejected": 1
+    },
+    "A-04": {
+     "approved": 26,
+     "rejected": 1
+    },
+    "A-05": {
+     "approved": 28,
+     "rejected": 1
+    },
+    "A-06": {
+     "approved": 12,
+     "rejected": 0
+    }
+   },
+   "reply_seconds": {
+    "median": 0.19,
+    "p95": 0.88
+   },
+   "first_reply_seconds": {
+    "median": 0.15,
+    "p95": 0.24
+   },
+   "agent_errors": 0
+  }
+ }
+}

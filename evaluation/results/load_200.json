@@ -1,0 +1,165 @@
+{
+ "type": "burst",
+ "cases": 200,
+ "wall_seconds": 22.0,
+ "agent_errors": 0,
+ "first_reply_seconds": {
+  "p50": 0.859,
+  "p95": 1.244,
+  "p99": 2.061,
+  "max": 2.292,
+  "within_5s": 1.0
+ },
+ "turn_seconds": {
+  "p50": 0.867,
+  "p95": 1.303,
+  "p99": 2.04,
+  "max": 2.292,
+  "within_30s": 1.0
+ },
+ "turns": 422,
+ "end_reasons": {
+  "handed_over": 174,
+  "resolved": 26
+ },
+ "handovers": {
+  "P1": 95,
+  "P2": 32,
+  "P3": 39
+ },
+ "simulator_summary": {
+  "reply_seconds": {
+   "median": 0.87,
+   "p95": 1.26
+  },
+  "first_reply_seconds": {
+   "median": 0.86,
+   "p95": 1.2
+  },
+  "tokens": {
+   "input": 494229,
+   "output": 50286,
+   "per_case": 2723
+  },
+  "agent_errors": 0
+ },
+ "agent_metrics": {
+  "since": "2026-12-10T12:08:04",
+  "cases": 200,
+  "first_reply_seconds": {
+   "p50": 0.854,
+   "p95": 1.242,
+   "p99": 2.06,
+   "mean": 0.885,
+   "target": 5
+  },
+  "turn_seconds": {
+   "p50": 0.866,
+   "p95": 1.299,
+   "p99": 2.038
+  },
+  "investigation_seconds": {
+   "p50": 0.026,
+   "p95": 0.061,
+   "target": 30
+  },
+  "handovers": {
+   "P3": 39,
+   "P1": 95,
+   "P2": 32
+  },
+  "handovers_by_shift": {
+   "night": 166
+  },
+  "actions_by_stage": {
+   "A-04:propose:shadow": 102,
+   "A-04:execute_emergency:shadow": 56,
+   "A-05:propose:shadow": 104,
+   "A-06:propose:shadow": 59
+  },
+  "by_language": {
+   "en": {
+    "cases": 68,
+    "handover_P3": 15,
+    "A-04:propose": 33,
+    "A-04:execute_emergency": 24,
+    "handover_P1": 37,
+    "A-05:propose": 39,
+    "A-06:propose": 21,
+    "handover_P2": 6
+   },
+   "manglish": {
+    "cases": 57,
+    "handover_P1": 32,
+    "A-04:propose": 34,
+    "A-04:execute_emergency": 17,
+    "A-05:propose": 35,
+    "handover_P2": 9,
+    "handover_P3": 8,
+    "A-06:propose": 12
+   },
+   "ms": {
+    "cases": 75,
+    "A-04:propose": 35,
+    "handover_P1": 26,
+    "A-05:propose": 30,
+    "handover_P3": 16,
+    "A-04:execute_emergency": 15,
+    "handover_P2": 17,
+    "A-06:propose": 26
+   }
+  },
+  "tokens": {
+   "input": 494229,
+   "output": 50286,
+   "per_case": 2722.6
+  },
+  "model_cost": {
+   "usd_total": 0.1043,
+   "myr_per_case": 0.00245,
+   "price_in_per_mtok_usd": 0.15,
+   "price_out_per_mtok_usd": 0.6
+  },
+  "failures": {
+   "model": 1
+  },
+  "agreement": {
+   "A-01": {
+    "agreement": null,
+    "cases": null
+   },
+   "A-02": {
+    "agreement": null,
+    "cases": null
+   },
+   "A-03": {
+    "agreement": 0.9444,
+    "cases": 36
+   },
+   "A-04": {
+    "agreement": 0.9669,
+    "cases": 121
+   },
+   "A-05": {
+    "agreement": 1.0,
+    "cases": 129
+   },
+   "A-06": {
+    "agreement": 0.9855,
+    "cases": 69
+   },
+   "A-07": {
+    "agreement": null,
+    "cases": 0
+   },
+   "A-08": {
+    "agreement": null,
+    "cases": 0
+   },
+   "A-09": {
+    "agreement": null,
+    "cases": 0
+   }
+  }
+ }
+}

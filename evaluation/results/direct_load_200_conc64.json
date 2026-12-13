@@ -1,0 +1,14 @@
+{
+ "n": 200,
+ "wall_seconds": 4.11,
+ "status": {
+  "200": 200
+ },
+ "p50": 2.075,
+ "p95": 3.302,
+ "p99": 4.031,
+ "max": 4.072,
+ "within_5s": 1.0,
+ "replies_with_handover": 200,
+ "empty_replies": 0
+}
